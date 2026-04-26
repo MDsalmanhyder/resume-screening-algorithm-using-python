@@ -94,22 +94,3 @@ The dataset used for this project consists of resumes collected from various sou
 Model
 The project uses various machine learning models to evaluate resumes. These models are trained on labeled data to classify resumes based on predefined criteria. The models include:
 
-Logistic Regression
-Support Vector Machines
-Random Forest
-Neural Networks
-Results
-The performance of the models is evaluated using metrics such as accuracy, precision, recall, and F1-score. The results are documented and visualized in the Jupyter notebooks.
-
-Contributing
-Contributions are welcome! If you have suggestions for improvements or new features, feel free to open an issue or submit a pull request.
-
-License
-This project is licensed under the MIT License. See the LICENSE file for more details.
-
-Contact
-For any questions or inquiries, please contact:
-
-Anukalp Mishra
-
-GitHub: anukalp-mishra
