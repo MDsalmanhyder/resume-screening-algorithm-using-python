@@ -75,8 +75,6 @@ Screening resumes usually involves a three-step process based on the role’s mi
 To get started with the project, clone the repository and install the required dependencies.
 
 ```bash
-git clone https://github.com/MDsalmanhyder/Resume-Screening.git
-cd Resume-Screening
 pip install -r requirements.txt
 ```
 ## Usage
